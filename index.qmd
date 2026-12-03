@@ -1,0 +1,51 @@
+---
+title: "Giant Pandas"
+subtitle: "Life of a bamboo specialist"
+---
+
+## Meet the giant panda
+
+![An adult giant panda. Photo: Colegota, CC BY-SA, via Wikimedia Commons.](https://upload.wikimedia.org/wikipedia/commons/5/54/Chengdu-pandas-d10.jpg){fig-alt="An adult giant panda sitting among greenery" width=70%}
+
+The giant panda (*Ailuropoda melanoleuca*) is a bear with a distinctive black-and-white coat, making it one of the most recognizable animals in the world.
+
+## Habitat
+
+Wild giant pandas live in cool, damp bamboo forests in mountainous regions, at roughly 1,200 to 3,500 meters above sea level. They are solitary animals and spend most of their time foraging.
+
+## Quick facts
+
+| Feature | Details |
+|---------|---------|
+| Scientific name | *Ailuropoda melanoleuca* |
+| Adult weight | About 70 to 125 kg |
+| Diet | Mostly bamboo, plus occasional small animals |
+| Daily eating | Up to 12 to 14 hours, 10+ kg of bamboo |
+| Lifespan | About 20 years in the wild, longer in captivity |
+| Conservation status | Vulnerable (IUCN, downlisted from Endangered in 2016) |
+
+## What they eat
+
+![A giant panda eating bamboo. Photo via Wikimedia Commons, CC BY-SA 3.0.](https://upload.wikimedia.org/wikipedia/commons/e/e6/Giant_Panda_eating_Bamboo.JPG){fig-alt="A giant panda sitting and eating bamboo" width=60%}
+
+Although pandas are classified as carnivores, bamboo makes up around 99% of their diet. They have an enlarged wrist bone that works like a "thumb," which helps them grip bamboo stalks.
+
+## Behavior
+
+- Pandas are mostly solitary and communicate through scent marking and vocalizations.
+- They do not hibernate, so they stay active through the winter.
+- Cubs are born tiny, weighing only about 100 grams, and depend on their mothers for well over a year.
+
+![A giant panda cub about one week old. Photo via Wikimedia Commons.](https://upload.wikimedia.org/wikipedia/commons/9/96/Chengdu-pandas-d18.jpg){fig-alt="A newborn giant panda cub, pink with sparse white fur" width=60%}
+
+## Conservation
+
+- Habitat loss and fragmentation are the biggest threats to wild pandas.
+- Protected reserves and habitat corridors help connect isolated populations.
+- Breeding programs and research centers support long-term recovery of the species.
+
+## Learn more
+
+- [WWF: Giant panda](https://www.worldwildlife.org/species/giant-panda)
+- [IUCN Red List: Giant panda](https://www.iucnredlist.org/species/712/121745669)
+- [Quarto websites](https://quarto.org/docs/websites)
